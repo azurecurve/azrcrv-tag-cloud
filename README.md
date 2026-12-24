@@ -28,6 +28,10 @@ Network-wide settings were removed in version 2.0.0 as part of a rebuild of the 
 
 ## Changelog
 
+### [Version 2.0.1](https://github.com/azurecurve/azrcrv-tag-cloud/releases/tag/v2.0.1)
+
+* Update UpdateClient.class.php to 2.6.0.
+
 ### [Version 2.0.0](https://github.com/azurecurve/azrcrv-tag-cloud/releases/tag/v2.0.0)
 
 * Rebuilt the plugin on azurecurve's current plugin architecture (namespaced code, one file per responsibility, tabbed admin UI), matching Feed to Post.
